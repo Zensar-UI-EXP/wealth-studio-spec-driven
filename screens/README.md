@@ -19,7 +19,7 @@ screens/
 - **ID:** `SCR-###-short-name`, never reused.
 - **Base / child:** a child screen (e.g. a dialog) lists its base screen; the base lists its children.
 - **Versions:** approved versions are frozen. Changes go in a new `vN` folder.
-- **Links:** `screen.md` lists every story that touched the screen and the version it produced.
+- **Links:** `screen.md` lists every feature that touched the screen and the version it produced.
 
 ## screen.md format
 
@@ -30,7 +30,7 @@ screens/
 - Children: SCR-002-dashboard-filters
 - Current version: v1
 
-| Version | Story | Design | Spec | Notes |
+| Version | Feature | Design | Spec | Notes |
 |---|---|---|---|---|
-| v1 | STORY-001 | Approved | Approved | Initial |
+| v1 | 001-feature-name | Approved | Approved | Initial |
 ```
