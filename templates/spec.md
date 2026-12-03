@@ -1,0 +1,60 @@
+# SCR-### Screen name — vN
+
+- Story: STORY-xxx
+- Preview: `preview.png`
+- Base screen: none | SCR-###
+- Status: Draft | Approved
+
+## Purpose
+
+One or two sentences.
+
+## Fields
+
+| Field | Type | Required | Validation | Source / API |
+|---|---|---|---|---|
+| | | | | |
+
+## Actions
+
+| Action | Trigger | Result | API call |
+|---|---|---|---|
+| | | | |
+
+## Business rules
+
+1.
+
+## States
+
+- Loading:
+- Empty:
+- Error:
+
+## Components
+
+| Component | Level (ShadCN / atom / molecule / organism) | Existing / New |
+|---|---|---|
+| | | |
+
+## Translation keys
+
+| Key | en-GB | en-ZA |
+|---|---|---|
+| | | |
+
+## Types, interfaces and constants
+
+| Name | Kind | File |
+|---|---|---|
+| | | |
+
+## Access
+
+Which roles can see / use this screen.
+
+## Acceptance criteria
+
+Copied from the story and made testable for this screen.
+
+1.
